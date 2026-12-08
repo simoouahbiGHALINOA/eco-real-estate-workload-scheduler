@@ -1,0 +1,12 @@
+[package]
+name = "eco-real-estate-workload-scheduler"
+version = "1.0.0"
+edition = "2024"
+
+[lib]
+name = "eco_real_estate_workload_scheduler"
+path = "src/lib.rs"
+
+[[bin]]
+name = "eco-real-estate-workload-scheduler"
+path = "src/main.rs"
