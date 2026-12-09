@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Rust scheduler for property maintenance, inspections, and lease operations.">
+  <title>ECO Real Estate Workload Scheduler</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17231d; background: #f3f7f4; }
+    body { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem; line-height: 1.6; }
+    main { background: white; border: 1px solid #d8e5dc; border-radius: 1rem; padding: 2rem; }
+    h1 { line-height: 1.2; color: #14532d; }
+    code { background: #eef4ef; padding: .15rem .35rem; border-radius: .25rem; }
+    a { color: #166534; }
+  </style>
+</head>
+<body>
+  <main>
+    <p>ECO-SYS · Operations planning</p>
+    <h1>Real Estate Workload Scheduler</h1>
+    <p>Plan property maintenance, inspections, and lease work against technician skills, work windows, deadlines, dependencies, and shared equipment.</p>
+    <h2>How scheduling works</h2>
+    <ul>
+      <li>Urgent ready work is considered first with deterministic deadline tie-breaking.</li>
+      <li>Prerequisites must finish before dependent work begins.</li>
+      <li>Technician shifts, required skills, resource reservations, and finish deadlines are enforced.</li>
+      <li>Unscheduled work includes a reason for follow-up.</li>
+    </ul>
+    <p>Times are integer minutes and reservations use half-open intervals. The planner is a predictable greedy scheduler, not an optimal global solver.</p>
+    <p><a href="architecture.md">Read the architecture</a> · <a href="https://github.com/simoouahbiGHALINOA/eco-real-estate-workload-scheduler">Source repository</a></p>
+  </main>
+</body>
+</html>
