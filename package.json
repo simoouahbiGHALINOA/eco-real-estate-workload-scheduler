@@ -1,5 +1,5 @@
 {
-  "name": "eco-real-estate-workload-scheduler",
+  "name": "@eco/real-estate-workload-scheduler",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
